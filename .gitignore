@@ -1,0 +1,15 @@
+# 编译产物
+*.ex4
+*.ex5
+
+# 日志与本地配置
+*.log
+*.ini
+*.set
+
+# 运行时生成的策略配置 CSV（按个人环境生成，不入库）
+StrategyPanel.csv
+
+# 系统/编辑器杂项
+Thumbs.db
+.DS_Store
